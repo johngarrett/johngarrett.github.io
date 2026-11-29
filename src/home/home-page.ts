@@ -23,6 +23,7 @@ export const HomePage = () => {
               <a href="/index.html">Home</a>
               <a href="/work.html">Work</a>
               <a href="/about.html">About</a>
+              <a href="/test-page.html">Test</a>
             </div>
           </div>
         `,

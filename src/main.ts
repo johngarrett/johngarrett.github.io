@@ -5,6 +5,7 @@ import { ResumePage } from "./resume";
 import { StyleSheet } from "./styles/styles";
 import { build } from "./utils";
 import { WorkPage } from "./work";
+import { TestPage } from "./test-page/test-page";
 
 const outputDir = process.env.BUILD_OUTPUT_DIR ?? "html-output";
 
@@ -40,6 +41,7 @@ const renderables = [
 
   WorkPage(),
   ResumePage(),
+  TestPage(),
   // css
   StyleSheet(),
 ];
