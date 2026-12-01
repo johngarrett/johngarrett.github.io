@@ -1,4 +1,5 @@
 import { html, type HTMLString } from "../utils";
+import { stylesheetHref } from "../styles/styles";
 
 export type HeadParams = {
   title: string;
@@ -12,7 +13,7 @@ export const head = ({ title, openGraph, extraLinks }: HeadParams): HTMLString =
       <title>${title}</title>
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <meta charset="UTF-8" />
-      <link rel="stylesheet" href="/styles.css" />
+      <link rel="stylesheet" href="${stylesheetHref}" />
       ${extraLinks?.map((href) => `<link rel="stylesheet" href="${href}" />`).join("\n") ?? ""}
 
       <meta property="og:type" content="website" />

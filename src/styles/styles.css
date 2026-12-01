@@ -390,8 +390,10 @@ nav a:active {
 .work-details {
   min-width: 0;
   padding-top: 0.75rem;
-  font-size: clamp(1rem, 1.1vw, 1.25rem);
-  line-height: 1.05;
+  font-size: 0.9rem
+    /*clamp(1rem, 1.1vw, 1.25rem)*/
+  ;
+  line-height: 1.45;
 }
 
 .work-details p {
